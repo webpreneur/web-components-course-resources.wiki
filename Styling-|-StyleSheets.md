@@ -45,3 +45,4 @@ The `CSSStyleSheet constructor`, `replace()` and `replaceSync()` methods are not
 * [Can I use - CSSStyleSheet() replace](https://caniuse.com/mdn-api_cssstylesheet_replace)
 * [Can I use - CSSStyleSheet() replaceSync](https://caniuse.com/mdn-api_cssstylesheet_replacesync)
 * [MDN - ShadowRoot.styleSheets](https://developer.mozilla.org/en-US/docs/Web/API/ShadowRoot/styleSheets)
+* [Chrome Web Dev - Constructable Stylesheets: seamless reusable styles](https://developers.google.com/web/updates/2019/02/constructable-stylesheets)
