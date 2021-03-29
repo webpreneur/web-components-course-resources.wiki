@@ -36,7 +36,7 @@ The following code will apply text colors accordingly to the color attribute of 
 <my-component color="blue">This text will be blue</my-component>
 ```
 
-
+According to the following code the `display` property of the `host` element of this component will be set to `grid`
 
 ```css
 :host(.grid) {
@@ -44,7 +44,7 @@ The following code will apply text colors accordingly to the color attribute of 
 }
 ```
 ```html
-<my-component class="grid">The `display` property of the `host` element of this component will be set to `grid`</my-component>
+<my-component class="grid"></my-component>
 ```
 
 ## ::part
