@@ -1,7 +1,25 @@
 # CSS StyleSheets
 
-We can insert style rules via the `insertRule()` method of the `CSSStyleSheet API`. Which accepts `@import` rules too. Therefore we can insert style rules of seperate CSS files, so we can write our component styles in their own CSS file. (We do not have to write them as template strings inside the component class.
+We can insert style rules via the `insertRule()` method of the `CSSStyleSheet API`. Which accepts `@import` rules too. Therefore we can insert style rules of seperate CSS files, so we can write our component styles in their own CSS file. We do not have to write them as template strings inside the component class.
+
+## CSSStyleSheet.insertRule()
+### Syntax
+`stylesheet.insertRule(rule [, index])`
+
+* `rule` - this could be a `rule-set` or an [at-rule](https://developer.mozilla.org/en-US/docs/Web/CSS/At-rule)
+* `index` - a positive integer less than or equal to `stylesheet.cssRules.length`. **All `@import` at-rules must precede the style rules!**
+
+
+### Restrictions
+* If trying to insert an `@import` at-rule after a style rule, the method aborts with a `HierarchyRequestError`.
 
 ## Important to note
 
-The `CSSStyleSheet constructor`, `replace()` and `replaceSync()` methods are not yet implemented in Firefox!
+The `CSSStyleSheet constructor`, `replace()` and `replaceSync()` methods are not yet implemented in Firefox and Safari!
+
+## References
+
+* [MDN CSSStyleSheet](https://developer.mozilla.org/en-US/docs/Web/API/CSSStyleSheet)
+* [Can I use - CSSStyleSheet() constructor](https://caniuse.com/mdn-api_cssstylesheet_cssstylesheet)
+* [Can I use - CSSStyleSheet() replace](https://caniuse.com/mdn-api_cssstylesheet_replace)
+* [Can I use - CSSStyleSheet() replaceSync](https://caniuse.com/mdn-api_cssstylesheet_replacesync)
