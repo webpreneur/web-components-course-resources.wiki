@@ -62,6 +62,10 @@ According to the following code the `display` property of the `host` element of 
 * [caniuse]()
 
 ## ::part
+You can specify a "styleable" part on any element in your shadow tree.
+
+### References
+* [Explainer: CSS Shadow ::part and ::theme](https://github.com/fergald/docs/blob/master/explainers/css-shadow-parts-1.md)
 
 ## ::theme
 
