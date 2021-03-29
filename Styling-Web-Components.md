@@ -35,3 +35,17 @@ The following code will apply text colors accordingly to the color attribute of 
 <my-component color="red">This text will be red.</my-component>
 <my-component color="blue">This text will be blue</my-component>
 ```
+
+## ::part
+
+## ::theme
+
+
+## Browser Support
+
+| CSS selector    | Edge          | Firefox       | Chrome        | Safari          | Opera         |
+|-----------------|---------------|---------------|---------------|-----------------|---------------|
+| :host           | Jan 2020 (79) | Jan 2020 (72) | Mar 2019 (73) | Mar 2020 (13.1) | Apr 2019 (60) |
+| :host-context() |               |               |               |                 |               |
+| ::part          |               |               |               |                 |               |
+| ::theme         |               |               |               |                 |               |
