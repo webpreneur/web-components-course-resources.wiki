@@ -5,6 +5,12 @@
 
 ## :host-context()
 
+### Description
+
+Select only instances of the custom element that are inside a particular ancestor.
+
+### Examples
+
 The following code will apply dark theming to all paragraph elements of the component if the web component is hosted inside of a body element of a CSS class of `dark-theme`.
 
 ```css
@@ -18,7 +24,14 @@ The following code will apply dark theming to all paragraph elements of the comp
 * [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:host-context())
 * [caniuse]()
 
-## :host 
+## :host
+
+
+### References
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:host)
+* [caniuse]()
+
+## :host()
 
 The following code will apply text colors accordingly to the color attribute of the web component.
 
@@ -46,6 +59,10 @@ According to the following code the `display` property of the `host` element of 
 ```html
 <my-component class="grid"></my-component>
 ```
+
+### References
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:host())
+* [caniuse]()
 
 ## ::part
 
