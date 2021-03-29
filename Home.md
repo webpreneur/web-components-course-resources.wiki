@@ -14,7 +14,7 @@ Of course, such as with everything else, using web components natively also has 
 * there can be more boilerplate code
 * IE 11 does not support web components
 
-## How to handle the disadvantes
+### How to handle the disadvantes
 * We can use an abstract base class for the general setup of a web component
 * There are ways to polyfill web components to support older browser
 
