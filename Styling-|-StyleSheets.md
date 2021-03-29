@@ -13,6 +13,25 @@ We can insert style rules via the `insertRule()` method of the `CSSStyleSheet AP
 ### Restrictions
 * If trying to insert an `@import` at-rule after a style rule, the method aborts with a `HierarchyRequestError`.
 
+### Example
+
+```js
+class MyComponent extends HTMLElement {
+  constructor() {
+    super();
+    this.attachShadow({ mode: "open" });
+    const style = document.createElement("style");
+    style.innerText = `:host { font-family: 'Raleway', sans-serif; }`;
+    this.shadowRoot.appendChild(style);
+  }
+  connectedCallback() {
+    const styleSheet = this.shadowRoot.styleSheets[0];
+    styleSheet.insertRule(`@import url('https://fonts.googleapis.com/css2?family=Raleway&display=swap')`);
+  }
+}
+```
+
+
 ## Important to note
 
 The `CSSStyleSheet constructor`, `replace()` and `replaceSync()` methods are not yet implemented in Firefox and Safari!
