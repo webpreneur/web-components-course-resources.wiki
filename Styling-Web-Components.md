@@ -23,10 +23,10 @@ The following code will apply dark theming to all paragraph elements of the comp
 The following code will apply text colors accordingly to the color attribute of the web component.
 
 ```css
-:host[color="red"] {
+:host([color="red"]) {
     color: red;
 }
-:host[color="blue"] {
+:host([color="blue"]) {
     color: blue;
 }
 ```
@@ -34,6 +34,17 @@ The following code will apply text colors accordingly to the color attribute of 
 ```html
 <my-component color="red">This text will be red.</my-component>
 <my-component color="blue">This text will be blue</my-component>
+```
+
+
+
+```css
+:host(.grid) {
+    display: grid;
+}
+```
+```html
+<my-component class="grid">The `display` property of the `host` element of this component will be set to `grid`</my-component>
 ```
 
 ## ::part
