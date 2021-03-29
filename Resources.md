@@ -4,6 +4,7 @@
 ### Articles tagged:
 * [WEB COMPONENTS](https://css-tricks.com/tag/web-components/)
 * [SHADOW DOM](https://css-tricks.com/tag/shadow-dom/)
+* [CUSTOM PROPERTIES](https://css-tricks.com/tag/custom-properties/)
 
 
 ## GITHUB
