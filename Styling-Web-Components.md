@@ -1,0 +1,37 @@
+# CSS Variables (Custom Properties)
+
+
+# CSS Selectors
+
+## :host-context()
+
+The following code will apply dark theming to all paragraph elements of the component if the web component is hosted inside of a body element of a CSS class of `dark-theme`.
+
+```css
+:host-context(body.dark-theme) p {
+  background: black;
+  color: white;
+}
+```
+
+### References
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:host-context())
+* [caniuse]()
+
+## :host 
+
+The following code will apply text colors accordingly to the color attribute of the web component.
+
+```css
+:host[color="red"] {
+    color: red;
+}
+:host[color="blue"] {
+    color: blue;
+}
+```
+
+```html
+<my-component color="red">This text will be red.</my-component>
+<my-component color="blue">This text will be blue</my-component>
+```
