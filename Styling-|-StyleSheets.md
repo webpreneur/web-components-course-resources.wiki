@@ -30,7 +30,9 @@ class MyComponent extends HTMLElement {
   }
 }
 ```
+## ShadowRoot.styleSheets
 
+The `styleSheets` `read-only` property of the `ShadowRoot` interface returns a `StyleSheetList` of `CSSStyleSheet` objects, for stylesheets explicitly linked into or embedded in a shadow tree.
 
 ## Important to note
 
@@ -42,3 +44,4 @@ The `CSSStyleSheet constructor`, `replace()` and `replaceSync()` methods are not
 * [Can I use - CSSStyleSheet() constructor](https://caniuse.com/mdn-api_cssstylesheet_cssstylesheet)
 * [Can I use - CSSStyleSheet() replace](https://caniuse.com/mdn-api_cssstylesheet_replace)
 * [Can I use - CSSStyleSheet() replaceSync](https://caniuse.com/mdn-api_cssstylesheet_replacesync)
+* [MDN - ShadowRoot.styleSheets](https://developer.mozilla.org/en-US/docs/Web/API/ShadowRoot/styleSheets)
