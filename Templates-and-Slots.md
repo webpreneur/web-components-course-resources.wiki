@@ -17,9 +17,31 @@ const template = document.createElement('template');
 const clone = template.content.cloneNode(true);
 ```
 
-
-## References
+### References
 * [MDN - Using templates and slots](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots)
 * [MDN - `<slot>` element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/slot)
 * [MDN - `<template>` element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template)
 * [MDN - `HTMLTemplateElement`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLTemplateElement)
+
+
+## HTML `<slot>` element
+The HTML `<slot>` element is a placeholder inside a web component that you can fill with your own markup, which lets you create separate DOM trees and present them together.
+
+### `name` property (attribute)
+The slot's name. A named slot is a `<slot>` element with a name attribute. This could be used to target specific slots inside of the web compononet from the outside.
+
+### `slotchange` event
+The `slotchange` event is fired on an `HTMLSlotElement` instance (`<slot>` element) when the node(s) contained in that slot change.
+⚠️ Note: the slotchange event doesn't fire if the children of a slotted node change — only if you change (e.g. add or delete) the actual nodes themselves.
+
+### `assignedElements()` and `assignedNodes()` methods
+The methods are returning a sequence of the elements/nodes assigned to this slot.
+
+
+### References
+* [MDN - slot](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/slot)
+* [MDN - HTMLSlotElement.name](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/name)
+* [MDN - HTMLSlotElement: slotchange event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/slotchange_event)
+* [MDN - slotchange example](https://github.com/mdn/web-components-examples/tree/master/slotchange)
+* [MDN - HTMLSlotElement.assignedElements()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/assignedElements)
+* [MDN - HTMLSlotElement.assignedNodes()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/assignedNodes)
