@@ -28,11 +28,11 @@ const clone = template.content.cloneNode(true);
 The HTML `<slot>` element is a placeholder inside a web component that you can fill with your own markup, which lets you create separate DOM trees and present them together.
 
 ### `name` property (attribute)
-The slot's name. A named slot is a `<slot>` element with a name attribute. This could be used to target specific slots inside of the web compononet from the outside.
+**Slots are identified by their name attribute.** A named slot is a `<slot>` element with a name attribute. This could be used to target specific slots inside of the web compononet from the outside.
 
 #### Examples
 
-In the following example our component template contains two slots with the names of `title` and `description`. When `<my-component>` is used in the document, **the slots are populated by slottable elements by including them inside the element with slot attributes** with the value of `description` and `title`.
+In the following example our component template contains two slots with the names of `title` and `description`. When `<my-component>` is used in the document, **the slots are populated by slottable elements by including them inside the element with slot attributes** with the value of `description` and `title`. If the slot's content isn't defined when the element is included in the markup, the `title` slot just contains the fallback content `<h1>Cool (default) Title</h1>`.
 
 ```html
 <my-component>
