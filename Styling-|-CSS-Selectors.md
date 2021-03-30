@@ -70,6 +70,33 @@ You can specify a "styleable" part on any element in your shadow tree.
 
 ## ::theme
 
+Only proposed?
+
+
+## :defined
+The `:defined` CSS pseudo-class represents any element that has been defined. This includes custom elements that have been successfully defined (i.e. with the `CustomElementRegistry.define()` method).
+
+### Examples
+
+#### Hiding elements until they are defined
+
+This is useful if you have a complex custom element that takes a while (eg. due to a `fetch` request) to load into the page — you might want to hide instances of the element until definition is complete, so that you don't end up with flashes of ugly unstyled elements on the page.
+
+```css
+my-component:not(:defined) {
+  display: none;
+}
+
+my-component:defined {
+  display: block;
+}
+```
+
+### References
+
+* [MDN `:defined`](https://developer.mozilla.org/en-US/docs/Web/CSS/:defined)
+* [CodePen | webpreneur - `CustomElements.whenDefined()` & `:defined`](https://codepen.io/webpreneur/pen/KKaNKRW)
+
 
 ## ::slotted
 The `::slotted()` CSS pseudo-element represents any element that has been placed into a slot inside an HTML template.
@@ -88,6 +115,7 @@ The `::slotted()` CSS pseudo-element represents any element that has been placed
 }
 
 ```
+
 
 ### References
 
