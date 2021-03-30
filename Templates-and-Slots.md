@@ -30,6 +30,10 @@ The HTML `<slot>` element is a placeholder inside a web component that you can f
 ### `name` property (attribute)
 The slot's name. A named slot is a `<slot>` element with a name attribute. This could be used to target specific slots inside of the web compononet from the outside.
 
+#### Examples
+
+In the following example our component template contains two slots with the names of `title` and `description`. When `<my-component>` is used in the document, **the slots are populated by slottable elements by including them inside the element with slot attributes** with the value of `description` and `title`.
+
 ```html
 <my-component>
     <p slot="description">Description of the much cooler title</p>
@@ -56,6 +60,7 @@ The methods are returning a sequence of the elements/nodes assigned to this slot
 ### References
 * [MDN - slot](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/slot)
 * [MDN - HTMLSlotElement.name](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/name)
+* [MDN - Element.slot](https://developer.mozilla.org/en-US/docs/Web/API/Element/slot)
 * [MDN - HTMLSlotElement: slotchange event](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/slotchange_event)
 * [MDN - slotchange example](https://github.com/mdn/web-components-examples/tree/master/slotchange)
 * [MDN - HTMLSlotElement.assignedElements()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSlotElement/assignedElements)
