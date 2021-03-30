@@ -71,6 +71,28 @@ You can specify a "styleable" part on any element in your shadow tree.
 ## ::theme
 
 
+## ::slotted
+The `::slotted()` CSS pseudo-element represents any element that has been placed into a slot inside an HTML template.
+
+### Examples
+
+```css
+/* Selects any element placed inside a slot */
+::slotted(*) {
+  font-weight: bold;
+}
+
+/* Selects any <span> placed inside a slot */
+::slotted(span) {
+  font-weight: bold;
+}
+
+```
+
+### References
+
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/::slotted)
+
 ## Browser Support
 
 | CSS selector    | Edge          | Firefox       | Chrome        | Safari          | Opera         |
