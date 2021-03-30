@@ -1,0 +1,1 @@
+The projected content via slots are not part of the shadow DOM of the web component itself. Therefore it can be styled "from the outside".
