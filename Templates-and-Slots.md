@@ -30,6 +30,21 @@ The HTML `<slot>` element is a placeholder inside a web component that you can f
 ### `name` property (attribute)
 The slot's name. A named slot is a `<slot>` element with a name attribute. This could be used to target specific slots inside of the web compononet from the outside.
 
+```html
+<my-component>
+    <p slot="description">Description of the much cooler title</p>
+    <h1 slot="title">This is a much cooler title</h1>
+</my-component>
+
+<template id="myComponentTemplate">
+    <slot name="title">
+        <h1>Cool (default) Title</h1>
+    <slot>
+    <slot name="description"></slot>
+</template>
+```
+
+
 ### `slotchange` event
 The `slotchange` event is fired on an `HTMLSlotElement` instance (`<slot>` element) when the node(s) contained in that slot change.
 ⚠️ Note: the slotchange event doesn't fire if the children of a slotted node change — only if you change (e.g. add or delete) the actual nodes themselves.
