@@ -7,6 +7,28 @@
 * [CUSTOM PROPERTIES](https://css-tricks.com/tag/custom-properties/)
 
 
+## DEV.TO
+
+* [tag: `[webcomponents]`](https://dev.to/t/webcomponents)
+
+### Using EventTarget for State Management
+
+The custom elements which are importing the same Singleton Class which extends EventTarget can then be placed in an HTML document — at any location within the DOM tree or component hierarchy — and they can all share a common state!
+
+* [Using EventTarget for State Management](https://dev.to/knowyourstandards/the-dom-eventtarget-interface-6ak?signin=true)
+* [Related Github Repo](https://github.com/KnowYourStandards/EventTarget)
+
+### Web Components: from zero to hero
+
+[Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
+
+### Misc
+
+* [ i18n in web components](https://dev.to/btopro/i18n-in-web-components-2gii)
+* [How to share styles in the Shadow DOM](https://dev.to/lamplightdev/how-to-share-styles-in-the-shadow-dom-4ag6)
+
+
+
 ## STACKOVERFLOW
 
 * [tagged: `[web-component]`](https://stackoverflow.com/questions/tagged/web-component)
@@ -14,6 +36,22 @@
 * [tagged: `[shadow-dom]`](https://stackoverflow.com/questions/tagged/shadow-dom)
 
 ## GITHUB
+
+### Vanilla Web Components
+
+* [search: `[vanilla web component]`](https://github.com/search?q=vanilla+web+component&type=Repositories)
+ 
+* [VanillaWC](https://github.com/vanillawc)
+* [Vanilla Web Components](https://github.com/vanillawc/vanillawc)
+
+### Real World App with Web Components
+
+* [Real World app build with vanilla web components](https://github.com/gothinkster/web-components-realworld-example-app)
+
+
+
+
+
 
 ### Web Components the Right Way
 A curated list of awesome Web Components resources.
@@ -30,3 +68,8 @@ A curated list of awesome Web Components resources.
 
 ## MDN
 [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
+
+
+## MISC
+
+* [](https://ayushgp.github.io/html-web-components-using-vanilla-js/)
