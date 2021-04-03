@@ -44,19 +44,22 @@ The custom elements which are importing the same Singleton Class which extends E
 * [VanillaWC](https://github.com/vanillawc)
 * [Vanilla Web Components](https://github.com/vanillawc/vanillawc)
 
+* [macro-carousel](https://github.com/ciampo/macro-carousel)
+
 ### Real World App with Web Components
 
 * [Real World app build with vanilla web components](https://github.com/gothinkster/web-components-realworld-example-app)
-
-
-
-
-
 
 ### Web Components the Right Way
 A curated list of awesome Web Components resources.
 
 [Web Components the Right Way](https://github.com/mateusortiz/webcomponents-the-right-way)
+
+### MDN
+
+[web-components-examples](https://github.com/mdn/web-components-examples)
+
+A series of web components examples, related to the MDN web components docs at [here](https://developer.mozilla.org/en-US/docs/Web/Web_Components).
 
 ## JAVASCRIPT.INFO
 
