@@ -1,25 +1,12 @@
-# Working Titles
-
-## I. Build your own Frontend Library from scratch
-
-Get all the main advantages of modern frameworks and libraries, such as (Angular, React, etc.) in vanilla javascript.
-
-- no build tools
-- no dependencies
-- no typescript or sass
-- ... only good old JS, HTML and CSS
-
-
-
-## II. Build your own vanilla js web component library
-## III. Web Components from Zero to Mastery
-
 # What you can learn in this course?
 * How to use the power of native web components and get all of the benefits of the popular frontend frameworks and libraries.
 
 ## Why to use web components?
 * to build reusable UI components
 * to encapsulate style and logics
+* because you can write apps without frameworks
+
+## Why to build web components 
 
 ## Advantages of web components
 * they are native, you can use them out of the box in a pure html and javascript file in no time
