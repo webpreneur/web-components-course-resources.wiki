@@ -41,3 +41,7 @@ Of course, such as with everything else, using web components natively also has 
 - CSS grid
 
 Instead of using one of the popular frameworks, libraries and build tools. Such as Angular, React, Vue, SvelteJS and Webpack.
+
+## IDE
+
+Sidenote: some examples will be presented at [WebComponents.dev](https://webcomponents.dev/). Hence it is better to showcase web components instead of codepen.io.

@@ -14,7 +14,34 @@ Get all the main advantages of modern frameworks and libraries, such as (Angular
 
 
 ## II. Build your own vanilla js web component library
+
+### (Free) GUI Kits
+
+* [Free GUI Kit Google Search](https://www.google.com/search?q=free+gui+kit)
+* [Top 50 Free Web UI Kits & Templates](https://speckyboy.com/free-web-ui-kits/)
+* [31 awesome (and free!) UI kits for mockups and wireframes](https://www.appcues.com/blog/30-awesome-free-ui-vector-kits-for-your-mockups-and-wireframes)
+
+
+
+### Inspiration
+
+* [intercom `favorite`](https://www.intercom.com/)
+* [customer.io](https://customer.io/)
+* [reclaim](https://reclaim.ai/)
+* [officevibe](https://officevibe.com/)
+* [zendesk](https://www.zendesk.com/)
+* [productboard](https://www.productboard.com/)
+* [surveysparrow](https://surveysparrow.com/)
+* [miro](https://miro.com/)
+* [chargebee](https://www.chargebee.com/)
+* [revv](https://www.revv.so/)
+* [drip](https://www.drip.com/)
+* [zoho](https://www.zoho.com/)
+* [baremetrics](https://baremetrics.com/)
+
 ## III. Web Components from Zero to Mastery
+
+
 ## IV. Build a browser board game with vanilla web components
 
 Build an awesome Vikings themed board game running in your browser. It is an amazing project to add to your portfolio if you want to get a job quickly.
@@ -23,22 +50,36 @@ It is not another tic tac to or snake, etc. clone. They are boring, this is inte
 
 ### Theme
 
-Vikings
-
-* [Vikings Icon Pack I.](https://www.flaticon.com/packs/viking-8)
-    * There is a lineal version too, which could be very useful at the board game GUI
-* 
-
-* [Dragons Icon Pack](https://www.flaticon.com/packs/dragons-5)
-* [Vikings Icon Pack II.](https://www.flaticon.com/packs/vikings-2)
-* [search term: `viking`](https://www.flaticon.com/search?word=viking&search-type=icons&license=selection&order_by=4&grid=big)
-* [search term: `dragon boat`](https://www.flaticon.com/search?word=dragon%20boat&search-type=icons&license=selection&order_by=4&grid=big)
-* [search term: `black smith`](https://www.flaticon.com/search?word=blacksmith&license=selection)
-
 
 ### Resources
 
-#### Board Game (designs and rulebooks)
+#### Print & Play Board Games
+
+Resources could be downloaded from the files section of each print and play board game page.
+
+[Print & Play](https://boardgamegeek.com/boardgamecategory/1120/print-play)
+
+##### Zombie in my Pocket
+
+[ZimP](https://boardgamegeek.com/boardgame/33468/zombie-my-pocket)
+
+- [ZimP 1.75 playaid (tracks Health, Attack, Sanity, Zombie Totem)](https://boardgamegeek.com/filepage/35266/zimp-175-playaid-tracks-health-attack-sanity-zombi)
+- [ZIMP scorepads](https://boardgamegeek.com/filepage/32701/zimp-scorepads)
+- [ZIMP The Oversized Version](https://boardgamegeek.com/filepage/57793/zimp-oversized-version)
+https://boardgamegeek.com/filepage/101174/bigdumbyaks-zombie-my-pocket-player-board
+https://boardgamegeek.com/filepage/71850/altoids-tin-stickers
+
+
+##### Infection Express
+
+[](https://boardgamegeek.com/boardgame/269279/infection-express-secondary-infection)
+
+#####
+[Four Against Darkness](https://boardgamegeek.com/boardgame/197097/four-against-darkness)
+
+
+
+
 
 #### GUI
 

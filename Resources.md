@@ -1,3 +1,13 @@
+
+## CODEPEN
+
+[search for web comps...](https://codepen.io/search/pens?q=web+component)
+
+[Collapsible section web component](https://codepen.io/heydon/pen/ZXdbxj)
+[Split view web component](https://codepen.io/onion2k/pen/dyMaBKO)
+[Progress Ring Web Component](https://codepen.io/jeremenichelli/pen/VMpKrQ)
+
+
 ## CSS TRICKS
 
 
@@ -37,6 +47,8 @@ The custom elements which are importing the same Singleton Class which extends E
 
 ## GITHUB
 
+- [W3C Specifications](https://github.com/w3c/webcomponents/)
+
 ### Vanilla Web Components
 
 * [search: `[vanilla web component]`](https://github.com/search?q=vanilla+web+component&type=Repositories)
@@ -72,6 +84,16 @@ A series of web components examples, related to the MDN web components docs at [
 ## MDN
 [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
 
+
+## SITEPOINT
+
+https://www.sitepoint.com/creating-a-multiselect-component-as-a-web-component/
+https://www.sitepoint.com/accessible-web-components/
+
+
+## JAVASCRIPT.PLAINENGLISH
+
+https://javascript.plainenglish.io/tagged/web-components
 
 ## MISC
 
