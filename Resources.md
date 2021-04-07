@@ -98,3 +98,4 @@ https://javascript.plainenglish.io/tagged/web-components
 ## MISC
 
 * [](https://ayushgp.github.io/html-web-components-using-vanilla-js/)
+* [Add Flexibility to Web Components With Slots](https://betterprogramming.pub/2020-008-add-flexibility-to-web-components-with-slots-c07ce2620952)

@@ -81,11 +81,6 @@ return [
     'selected',
     'loop',
     'navigation',
-    'pagination',
-    'disable-drag',
-    'slides-per-view',
-    'reduced-motion',
-    'auto-focus',
 ];
 ```
 
@@ -127,6 +122,18 @@ class BaseComponent extends HTMLElement {
 
 ```
 
+### `elements` property on the custom element constructor
+
+```js
+
+    connectedCallback() {
+        this.elements = {
+            title: this.shadowRoot.querySelector(FOO.TITLE),
+            subtitle: this.shadowRoot.querySelector(FOO.SUBTITLE),
+        }
+    }
+
+```
 
 
 ### jsdoc annotations
