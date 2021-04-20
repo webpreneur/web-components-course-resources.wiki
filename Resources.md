@@ -10,6 +10,7 @@
 
 ## CSS TRICKS
 
+* [Web Components Are Easier Than You Think](https://css-tricks.com/web-components-are-easier-than-you-think/)
 
 ### Articles tagged:
 * [WEB COMPONENTS](https://css-tricks.com/tag/web-components/)
@@ -20,6 +21,10 @@
 ## DEV.TO
 
 * [tag: `[webcomponents]`](https://dev.to/t/webcomponents)
+
+## MEDIUM
+
+* [Web Components](https://medium.com/tag/web-components)
 
 ### Using EventTarget for State Management
 
