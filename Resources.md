@@ -21,6 +21,7 @@
 ## DEV.TO
 
 * [tag: `[webcomponents]`](https://dev.to/t/webcomponents)
+* [Pie Chart Web Component](https://dev.to/dannyengelman/what-web-technologies-are-required-to-draw-a-pie-chart-in-2021-spoiler-alert-a-standard-web-component-will-do-1j56)
 * [Learn basic Web Components](https://dev.to/98lenvi/learn-basic-web-components-66e)
 
 ## MEDIUM
