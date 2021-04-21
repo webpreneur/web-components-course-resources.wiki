@@ -21,6 +21,7 @@
 ## DEV.TO
 
 * [tag: `[webcomponents]`](https://dev.to/t/webcomponents)
+* [Learn basic Web Components](https://dev.to/98lenvi/learn-basic-web-components-66e)
 
 ## MEDIUM
 

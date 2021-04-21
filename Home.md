@@ -8,9 +8,18 @@
 
 ## Why to build web components 
 
-## Advantages of web components
-* they are native, you can use them out of the box in a pure html and javascript file in no time
-* faster page loads and speeds because of the native nature of web components
+## Advantages (Benefits) of web components
+
+* They are native, you can use them out of the box in a pure html and javascript file in no time. **No build tool necessary**.
+* **Faster page loads and speeds** because of the native nature of web components.
+
+- Web components make it easier to build sophisticated, stylized apps with custom behavior with less coding and more flexibility.
+
+- Because they are **encapsulated**, web component stylings and data are not affected by external stylings, nor are their stylings applied externally. 
+
+- **They can be used by any JavaScript framework**, including Angular, React and Vue.
+
+- Regardless of framework, web components can be consumed across all the teams in the organization.
 
 ## Disadvantages
 Of course, such as with everything else, using web components natively also has its disadvantages.
