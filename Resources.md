@@ -82,6 +82,9 @@ A series of web components examples, related to the MDN web components docs at [
 
 ## JAVASCRIPT.INFO
 
+Web components is a set of standards to make self-contained components: custom HTML-elements with their own properties and methods, encapsulated DOM and styles.
+
+* [Web components](https://javascript.info/web-components)
 * [Custom Elements](https://javascript.info/custom-elements)
 
 ## WEB FUNDAMENTALS (Google)
