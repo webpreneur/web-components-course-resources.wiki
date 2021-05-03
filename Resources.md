@@ -105,6 +105,10 @@ https://www.sitepoint.com/accessible-web-components/
 
 https://javascript.plainenglish.io/tagged/web-components
 
+## SMASHING MAGAZINE
+
+[CATEGORY - Web Components](https://www.smashingmagazine.com/category/web-components)
+
 ## MISC
 
 * [](https://ayushgp.github.io/html-web-components-using-vanilla-js/)
